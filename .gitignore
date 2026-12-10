@@ -1,0 +1,13 @@
+backend/.venv/
+backend/.env
+frontend/node_modules/
+frontend/dist/
+__pycache__/
+
+# Python test/cache artifacts
+.pytest_cache/
+*.py[cod]
+
+# Local environment files
+.env
+**/.env
